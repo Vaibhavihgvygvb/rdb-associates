@@ -34,6 +34,12 @@ export const PRACTICES = [
   "Cyber Law",
   "Tribunals & Regulatory",
   "Advisory & Drafting",
+  "Criminal Litigation",
+  "Matrimonial Law",
+  "Legal Adoption",
+  "Intellectual Property (IP)",
+  "Medical Legal",
+  "Living Will Strategy",
 ];
 
 export const FORUMS = [

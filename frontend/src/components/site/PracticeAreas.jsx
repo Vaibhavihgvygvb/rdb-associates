@@ -1,4 +1,4 @@
-import { Scale, Briefcase, Gavel, Handshake, Stethoscope, ShieldCheck, Building2, FileText } from "lucide-react";
+import { Scale, Briefcase, Gavel, Handshake, Stethoscope, ShieldCheck, Building2, FileText, Sword, Heart, Users, Lock, Clipboard, PenTool } from "lucide-react";
 import { useRef, useState } from "react";
 import Reveal from "@/components/motion/Reveal";
 import Modal from "@/components/site/Modal";
@@ -43,6 +43,36 @@ const areas = [
     icon: FileText, title: "Advisory & Drafting", body: "Precise legal opinions, pleadings, agreements and pre-litigation strategy for individuals and enterprises.",
     detail: "Preventive legal care is often more valuable than litigation. RDB Associates offers comprehensive advisory and drafting services including detailed legal opinions, commercial agreements and contracts, pleadings and petitions, written submissions, and pre-litigation strategy assessments. Every document produced by the chambers is crafted with precision, clarity, and an eye toward its potential use in adversarial proceedings. Ramandeep Bawa personally reviews every opinion and pleading before it leaves the chambers.",
     acts: ["Indian Contract Act, 1872", "Indian Stamp Act, 1899", "Registration Act, 1908"],
+  },
+  {
+    icon: Sword, title: "Criminal Litigation", body: "Criminal complaints, bail applications, defence and trial proceedings before criminal courts.",
+    detail: "The criminal litigation practice covers representation in criminal complaints, bail and anticipatory bail applications, defence during trial, and appellate proceedings before the Sessions Court, High Court and Supreme Court. Ramandeep Bawa appears for the accused in offences under the Bharatiya Nyaya Sanhita, 2023, and allied special and local laws, handling everything from pre-arrest advice and bail hearings to cross-examination and final arguments at trial. The chambers approach every criminal brief with the same rigour applied to civil litigation — meticulous preparation, careful evidence management, and a clear case strategy from the first appearance to judgment.",
+    acts: ["Bharatiya Nyaya Sanhita, 2023", "Bharatiya Nagarik Suraksha Sanhita, 2023", "Bharatiya Sakshya Adhiniyam, 2023"],
+  },
+  {
+    icon: Heart, title: "Matrimonial Law", body: "Divorce, maintenance, custody, matrimonial disputes and family court proceedings.",
+    detail: "Matrimonial law covers the full range of family disputes including divorce, judicial separation, restitution of conjugal rights, maintenance and alimony, child custody, and guardianship. The chambers appear before Family Courts and District Courts in matrimonial matters, advising clients on settlement, drafting petitions and written statements, and conducting contested proceedings where an amicable resolution is not possible. Every matter is handled with the sensitivity that family disputes require, balanced with firm advocacy where the client's rights are at stake.",
+    acts: ["Hindu Marriage Act, 1955", "Special Marriage Act, 1954", "Guardians and Wards Act, 1890", "Protection of Women from Domestic Violence Act, 2005", "Hindu Adoption and Maintenance Act, 1956"],
+  },
+  {
+    icon: Users, title: "Legal Adoption", body: "Adoption procedures, guardianship, and family court representation for adoptive parents.",
+    detail: "Legal adoption requires strict compliance with the Hindu Adoption and Maintenance Act, 1956 and the Juvenile Justice (Care and Protection of Children) Act, 2015, including the procedures laid down under the Adoption Regulations, 2017. The chambers advise prospective adoptive parents on eligibility, documentation, consent requirements, and the filing of adoption petitions before the appropriate court. Where guardianship or wardship is the more appropriate route, the chambers represent clients in guardianship proceedings under the Guardians and Wards Act, 1890, ensuring the child's welfare remains the paramount consideration throughout.",
+    acts: ["Hindu Adoption and Maintenance Act, 1956", "Juvenile Justice (Care and Protection of Children) Act, 2015", "Adoption Regulations, 2017", "Guardians and Wards Act, 1890"],
+  },
+  {
+    icon: Lock, title: "Intellectual Property (IP)", body: "Trade mark registration, patent filing, copyright protection and IP enforcement.",
+    detail: "The intellectual property practice covers the three principal forms of IP protection: trade marks, patents and copyright. The chambers assist clients with trade mark registration, classification searches, opposition and rectification proceedings under the Trade Marks Act, 1999; patent filing, specification drafting and prosecution under the Patents Act, 1970; and copyright registration, assignment and infringement matters under the Copyright Act, 1957. Where IP rights are infringed, the chambers provide enforcement advice and representation, including cease-and-demand correspondence and litigation where necessary.",
+    acts: ["Trade Marks Act, 1999", "Patents Act, 1970", "Copyright Act, 1957"],
+  },
+  {
+    icon: Clipboard, title: "Medical Legal", body: "Medical negligence, healthcare compliance, medicolegal advisory and consumer forum matters.",
+    detail: "Medical legal practice sits at the intersection of healthcare and the law. The chambers advise healthcare providers, institutions and patients on professional negligence claims, informed consent disputes, patient rights, and regulatory compliance under the Clinical Establishments Act. Where a complaint reaches a Consumer Disputes Redressal Commission or a criminal forum, the chambers provide representation grounded in an understanding of both medical standards and legal procedure. The work also covers hospital documentation policies, consent form review, and proactive risk management for healthcare clients.",
+    acts: ["Consumer Protection Act, 2019", "Clinical Establishments (Registration and Regulation) Act, 2010", "Indian Medical Council Act, 1956", "Bharatiya Nyaya Sanhita, 2023 — provisions on medical negligence"],
+  },
+  {
+    icon: PenTool, title: "Living Will Strategy", body: "Advance medical directives, living wills, estate planning and end-of-life legal planning.",
+    detail: "A living will — or advance medical directive — records a person's wishes about medical treatment in the event they become unable to communicate those wishes themselves. The chambers advise clients on the legal validity of living wills, their drafting and execution, and their relationship with the law on euthanasia and the right to refuse treatment as recognised by the Supreme Court of India. The practice also covers related end-of-life planning, including powers of attorney, healthcare proxies, and testamentary instruments, so that a client's wishes are documented and enforceable when they matter most.",
+    acts: [],
   },
 ];
 

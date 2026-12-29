@@ -283,7 +283,10 @@ async def profile():
         "practice_areas": [
             "Civil Litigation", "Commercial Litigation", "Trial Advocacy",
             "Alternative Dispute Resolution", "Medical Law & Ethics",
-            "Cyber Law", "Litigation before Tribunals", "Legal Advisory & Drafting",
+            "Cyber Law", "Tribunals & Regulatory", "Legal Advisory & Drafting",
+            "Criminal Litigation", "Matrimonial Law", "Legal Adoption",
+            "Intellectual Property (IP)", "Medical Legal",
+            "Living Will Strategy",
         ],
     }
 

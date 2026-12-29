@@ -12,7 +12,7 @@ import { CHAMBERS_ADDRESS, EMAIL, PHONE_DISPLAY, PHONE_E164 } from "@/data/chamb
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 const API = `${BACKEND_URL}/api`;
 
-const initial = { name: "", email: "", phone: "", practice_area: "", subject: "", message: "" };
+const initial = { name: "", email: "", phone: "", subject: "", message: "" };
 
 // field -> rule name in lib/validate.js
 const SCHEMA = {
@@ -20,7 +20,6 @@ const SCHEMA = {
   email: "email",
   phone: "phone",
   subject: "subject",
-  practice_area: "practice_area",
   message: "message",
 };
 
@@ -32,12 +31,6 @@ const LABELS = {
   subject: "Subject",
   message: "Brief Description of Matter",
 };
-
-const areas = [
-  "Civil Litigation", "Commercial Litigation", "Trial Advocacy",
-  "Alternative Dispute Resolution", "Medical Law & Ethics",
-  "Cyber Law", "Advisory & Drafting", "Other",
-];
 
 /**
  * `headingLevel` exists because this section renders in two places: as one
@@ -154,12 +147,6 @@ export default function Contact({ headingLevel = 2 }) {
                     <Field label="Phone *" error={shown("phone")} htmlId="contact-phone">
                       <input data-testid="contact-phone" name="phone" required aria-required="true" value={form.phone} onChange={onChange} onBlur={onBlur}
                         aria-invalid={!!shown("phone")} className="input-line" />
-                    </Field>
-                    <Field label="Practice Area">
-                      <select data-testid="contact-area" name="practice_area" value={form.practice_area} onChange={onChange} className="input-line bg-transparent">
-                        <option value="">Select a practice area</option>
-                        {areas.map((a) => <option key={a} value={a}>{a}</option>)}
-                      </select>
                     </Field>
                   </FieldGroup>
 

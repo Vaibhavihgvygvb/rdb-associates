@@ -15,6 +15,12 @@ const practiceAreas = [
   ["Cyber Law", "/practice-areas"],
   ["Tribunals & Regulatory", "/practice-areas"],
   ["Advisory & Drafting", "/practice-areas"],
+  ["Criminal Litigation", "/practice-areas"],
+  ["Matrimonial Law", "/practice-areas"],
+  ["Legal Adoption", "/practice-areas"],
+  ["Intellectual Property (IP)", "/practice-areas"],
+  ["Medical Legal", "/practice-areas"],
+  ["Living Will Strategy", "/practice-areas"],
 ];
 
 const expertise = [
@@ -24,6 +30,12 @@ const expertise = [
   ["Litigation Management", "/expertise"],
   ["Legal Research", "/expertise"],
   ["Dispute Resolution", "/expertise"],
+  ["Criminal Litigation", "/expertise"],
+  ["Matrimonial Law", "/expertise"],
+  ["Legal Adoption", "/expertise"],
+  ["Intellectual Property (IP)", "/expertise"],
+  ["Medical Legal", "/expertise"],
+  ["Living Will Strategy", "/expertise"],
 ];
 
 const firmLinks = [
