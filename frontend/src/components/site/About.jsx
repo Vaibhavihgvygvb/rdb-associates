@@ -11,12 +11,12 @@ export default function About() {
             <div className="lg:col-span-5 relative">
               {/* Drifts the whole portrait block — frame, image and caption move
                   together, so the offset border stays registered to the photo. */}
-              <Parallax speed={34} asChild>
-                <div className="relative">
+              <Parallax speed={16} asChild>
+                <div className="relative overflow-hidden">
                   <div className="absolute -top-4 -left-4 w-full h-full border border-brown/60" aria-hidden />
                   {/* Sits at the top of /about, so it loads eagerly. */}
-                  <FadeImage src={PORTRAIT} srcSet={PORTRAIT_SRCSET} sizes="(min-width: 1024px) 480px, (min-width: 768px) 45vw, 92vw" alt="Ramandeep Bawa, Advocate" data-testid="about-portrait" priority
-                    className="relative w-full h-[520px] md:h-[620px] object-cover grayscale-[15%]" />
+                  <FadeImage src={PORTRAIT} srcSet={PORTRAIT_SRCSET} sizes="(min-width: 1024px) 50vw, (min-width: 768px) 45vw, 92vw" alt="Ramandeep Bawa, Advocate" data-testid="about-portrait" priority
+                    className="relative w-full h-[520px] md:h-[620px] object-cover object-top" />
                   <div className="absolute bottom-6 left-6 right-6 bg-sage/95 border border-brown/50 px-6 py-5 backdrop-blur-sm">
                     <p className="text-brown-on-dark text-[10px] uppercase tracking-widest-plus">Founding Advocate</p>
                     <p className="text-cream font-serif text-xl mt-1">Ramandeep Bawa</p>

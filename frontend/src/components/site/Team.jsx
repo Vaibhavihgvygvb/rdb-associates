@@ -30,7 +30,7 @@ export default function Team() {
             <div className="md:col-span-5 lg:col-span-4 relative min-h-[380px]">
               {/* object-top: this frame is close to square while the portrait is taller
                   than it is wide, so a centred crop would cut the hairline. */}
-              <FadeImage src={lead.image.src} srcSet={lead.image.srcSet} sizes="(min-width: 1024px) 400px, (min-width: 768px) 42vw, 100vw" alt={`${lead.name}, ${lead.role}`} className="absolute inset-0 w-full h-full object-cover object-top grayscale-[10%]" />
+              <FadeImage src={lead.image.src} srcSet={lead.image.srcSet} sizes="(min-width: 1024px) 40vw, (min-width: 768px) 42vw, 100vw" alt={`${lead.name}, ${lead.role}`} className="absolute inset-0 w-full h-full object-cover object-top grayscale-[10%]" />
             </div>
             <div className="md:col-span-7 lg:col-span-8 p-8 md:p-12 flex flex-col justify-center">
               <div className="text-[11px] uppercase tracking-widest-plus text-brown font-semibold">Founding Advocate</div>
