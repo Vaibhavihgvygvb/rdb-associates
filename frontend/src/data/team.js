@@ -135,6 +135,8 @@ export const MEMBERS = [
       year: "2026",
     },
 
+    linkedin: "https://in.linkedin.com/in/gaurang-bhalotia-187b22197",
+
     // PENDING SIGN-OFF — do not publish as written without confirming it.
     //
     // The text supplied describes appearances before the Supreme Court of
